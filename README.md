@@ -27,7 +27,7 @@ Each active build is checked against live memory, calibration values, byte-exact
 | **Windows 10/11 (x64)** | **Steam** | **`27.1.0+2505117`**, `27.0.1+2503222`, `27.0.1+2494687`, `27.0.0+2493426`, `27.0.0+2486695` | Full read/write support, dual-role player-staff support, x64 runtime hooks |
 | **Windows 10/11 (x64)** | **Xbox / Game Pass** | **`27.1.0+2505117`**, `27.0.1+2494687`, `27.0.0+2493426` | Full parity with Steam, dual-role player-staff support |
 | **macOS 13+ (Apple silicon)** | **FM27 Steam** | **`27.1.0+2505117`**, `27.0.1+2503222` | NativeAOT `.dmg`, ARM64 runtime hooks, verified Continue + Load Game crash gate |
-| **macOS 13+ (Apple silicon)** | **FM27 Touch** | **`27.1.0+2505719`**, `27.0.1+2503222`, `27.0.0+2492889` *(experimental)* | NativeAOT `.dmg`, `27.1.0`/`27.0.1` verified Continue + Load Game crash gate (Touch has no referee list) |
+| **macOS 13+ (Apple silicon)** | **FM27 Touch** | **`27.2.1+2536568`**, **`27.1.0+2505719`**, `27.0.1+2503222`, `27.0.0+2492889` *(experimental)* | NativeAOT `.dmg`, `27.1.0`/`27.0.1` verified Continue + Load Game crash gate (Touch has no referee list) |
 
 Other builds need a new offset profile; see [After a game patch](#after-a-game-patch).
 
